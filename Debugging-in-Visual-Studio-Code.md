@@ -49,6 +49,19 @@ To create a new _run configuration_ for a python file that you want to debug, co
 
 ***
 
+## Run a _run configuration_
+* Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)
+
+  ![Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration_open_run_menu.png)
+
+* Select a _run configuration_:
+
+  ![Open the selection dropdown](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration_open_selection_dropdown.png)
+
+  ![Select a run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/select_run_configuration.png)
+
+***
+
 ## Example: A _run configuration_ for _configurations/highway/configuration.py_
 ```
 {

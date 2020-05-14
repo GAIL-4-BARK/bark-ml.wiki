@@ -9,3 +9,8 @@
   * `bazel build //... --compilation_mode=dbg`
 * Open VS Code from terminal (from still inside the bark-ml repository clone):
   * `code .`
+* You can now close the terminal
+
+## Setup a specific run configuration 
+* Open the run menu:
+  * 

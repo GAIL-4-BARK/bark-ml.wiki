@@ -60,6 +60,10 @@ To create a new _run configuration_ for a python file that you want to debug, co
 
   ![Select a run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/select_run_configuration.png)
 
+* Run the _run configuration_ (Or hit F5):
+
+  ![Run the run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration_run_selected_configuration.png)
+
 ***
 
 ## Example: A _run configuration_ for _configurations/highway/configuration.py_

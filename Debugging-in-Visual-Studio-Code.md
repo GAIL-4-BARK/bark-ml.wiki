@@ -12,5 +12,14 @@
 * You can now close the terminal
 
 ## Setup a specific run configuration 
-* Open the run menu:
-  * 
+* Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D):
+
+  ![Click on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/create_launch_json_highlighted.png)
+
+* Create a new _launch.json_ file for the run configurations by clicking on _create a launch.json file_:
+
+  ![Create a new launch.json file for the run configurations by clicking on create a launch.json file](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/create_launch_json_create_a_launch_json_file.png)`
+
+* Select _Python file_ for the type of debug configuration:
+
+  ![Select Python file for the type of debug configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/select_debug_configuration.png)

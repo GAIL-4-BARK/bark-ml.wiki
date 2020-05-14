@@ -27,7 +27,11 @@ VS Code stores the run configurations in a **.vscode/launch.json** file. If ther
 ## Add a run configuration for a python file
 The following template is inserted into the **.vscode/launch.json** file. If there exists no **.vscode/launch.json** file see the previous section.  
 
-To create a new _run configuration_ for a python file that you want to debug, copy the following template into the _configurations_ section of the **launch.json** file:
+To create a new _run configuration_ for a python file that you want to debug (for an example see the next section):
+
+* Copy the following template into the _configurations_ section of the **launch.json** file
+* Replace the parts in `<ANGLE-BRACKETS>` with your specific needs
+
 ```
 {
     "name": "Python: <THE-NAME-OF-YOUR-CONFIGURATION>",

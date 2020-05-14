@@ -14,7 +14,7 @@
 ***
 
 ## Create a _launch.json_ file
-VS Code stores the run configurations in a **launch.json** file. If there is already a **launch.json** file in the **.vscode** directory, you can skip this section
+VS Code stores the run configurations in a **.vscode/launch.json** file. If there is already a **.vscode/launch.json** file, you can skip this section
 * Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D):
 
   ![Click on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/create_launch_json_highlighted.png)
@@ -30,7 +30,7 @@ VS Code stores the run configurations in a **launch.json** file. If there is alr
 ***
 
 ## Add a run configuration for a python file
-The following template is inserted into the **launch.json** file in the **.vscode** directory. If there exists no **launch.json** file see the previous section.  
+The following template is inserted into the **.vscode/launch.json** file. If there exists no **.vscode/launch.json** file see the previous section.  
 
 To create a new _run configuration_ for a python file that you want to debug, copy the following template into the _configurations_ section of the **launch.json** file:
 ```
@@ -47,6 +47,8 @@ To create a new _run configuration_ for a python file that you want to debug, co
 },
 ```
 
+***
+
 ## Example: A _run configuration_ for _configurations/highway/configuration.py_
 ```
 {
@@ -61,7 +63,7 @@ To create a new _run configuration_ for a python file that you want to debug, co
         }
 },
 ```
-The finished **launch.json** should then look like this:
+The finished **.vscode/launch.json** should then look like this:
 ```
 {
     "version": "0.2.0",

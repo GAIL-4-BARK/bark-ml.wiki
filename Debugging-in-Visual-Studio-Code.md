@@ -15,17 +15,12 @@
 
 ## Create a _launch.json_ file
 VS Code stores the run configurations in a **.vscode/launch.json** file. If there is already a **.vscode/launch.json** file, you can skip this section
-* Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D):
 
-  ![Click on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/create_launch_json_highlighted.png)
+* Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)
+* Create a new **launch.json** file for the run configurations by clicking on **create a launch.json file**
+* Select **Python file** for the type of debug configuration
 
-* Create a new **launch.json** file for the run configurations by clicking on **create a launch.json file**:
-
-  ![Create a new launch.json file for the run configurations by clicking on create a launch.json file](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/create_launch_json_create_a_launch_json_file.png)`
-
-* Select **Python file** for the type of debug configuration:
-
-  ![Select Python file for the type of debug configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/select_debug_configuration.png)
+  ![Create a new launch.json for the run configurations](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/create_launch_json.gif)
 
 ***
 
@@ -50,19 +45,12 @@ To create a new _run configuration_ for a python file that you want to debug, co
 ***
 
 ## Run a _run configuration_
+
 * Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)
+* Select a _run configuration_
+* Run the _run configuration_ by clicking on play (or hit F5)
 
-  ![Open the run menu by clicking on the triangle in the left side bar to open the run menu (Ctrl+Shift+D)](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration_open_run_menu.png)
-
-* Select a _run configuration_:
-
-  ![Open the selection dropdown](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration_open_selection_dropdown.png)
-
-  ![Select a run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/select_run_configuration.png)
-
-* Run the _run configuration_ (Or hit F5):
-
-  ![Run the run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration_run_selected_configuration.png)
+  ![Run a run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration.gif)
 
 ***
 

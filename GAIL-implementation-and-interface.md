@@ -11,7 +11,7 @@
 * __generator__: A network of the GAIL agent which maps the observed state into an action. (receives an observation and outputs a corresponding action)
 * __discriminator__: A neural network of the GAIL agent, which receives an observation of the world and a corresponding action and tries to classify it into agent and expert behavior.
 * __replay buffer__: A stack of previously recorded interactions with the environment containing an observation and a corresponding action that was carried out by the generator. It has got a fixed max size. If new points are inserted beyond this limit, the oldest point is discarded from the buffer.
-*__expert buffer__: A stack of recorded interactions of the expert containing an observation and a corresponding action that was carried out by the expert.
+* __expert buffer__: A stack of recorded interactions of the expert containing an observation and a corresponding action that was carried out by the expert.
 * __warm up__: The section of the training when the agent takes pure random actions. In this phase the generator network is not used and the agent basically just acts blindly irregardless of the current state. This is only necessary to fill up the replay buffer for the first time.
 
 ## Basic algorithm:

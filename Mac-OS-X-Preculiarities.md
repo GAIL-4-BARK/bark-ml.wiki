@@ -11,7 +11,7 @@ See [https://github.com/pyenv/pyenv/issues/1375#issuecomment-524280004](https://
 
 Solution:
 * `pip matplotlib`
-* `~/.matplotlib/matplotlibrc`
+* `nano ~/.matplotlib/matplotlibrc`
 * Insert `backend: TkAgg`
 * Save and exit <br>
 

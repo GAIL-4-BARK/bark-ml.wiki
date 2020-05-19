@@ -6,7 +6,7 @@ The Simulation in BARK follows the simple pattern of repetitive processing the a
 
 For running the actual raw simulation only the configured world and it´s Step()-Function is needed. An overview for this function is given below.
 
-[graphic]
+![WorldStep_Overview](https://user-images.githubusercontent.com/39998047/82322647-2706d900-99d7-11ea-90c5-d8781167236b.png)
 
 1. Involved Objects during Simulation
 

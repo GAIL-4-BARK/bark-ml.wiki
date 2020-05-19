@@ -2,7 +2,7 @@ For Understanding how to implement our GAIL-agent, it is critical to know the sy
 
 The Simulation in BARK follows the simple pattern of repetitive processing the activities of Planning and Execution for all cars (in the following more generally defined as agents) in a sequential manner for a specified number of steps. For each simulation-step its size has to be defined in fractions of a second. At the moment it´s only possible to define a uniform step size for the whole simulation. This is also shown in the following graphic.
 
-(Graphic here)
+![Simulation_Process_Overview](https://user-images.githubusercontent.com/39998047/82323562-887b7780-99d8-11ea-8020-9d5957e8b58a.png)
 
 For running the actual raw simulation only the configured world and it´s Step()-Function is needed. An overview for this function is given below.
 
@@ -23,7 +23,7 @@ Inside the DoPlanning-Function, at first the current position (X,Y,Theta) of all
 (1) The ObservedWorld for the agent based on "NewWorld" and its AgentID is generated.
 (2) On the basis of his ObservedWorld and the size of the simulation step (simulation timestep) the behavior model generates a trajectory from the current state to the a state at the end of the simulation step. The trajectory is implemented as an Eigen::Matrix with dynamic size (see graphic below).
 
-[graphic]
+![Trajectory](https://user-images.githubusercontent.com/39998047/82324366-cd53de00-99d9-11ea-8d12-0f1b66765e59.png)
 
 The columns represent the state of the car, which consists of five dimensions time, x-coordinate, y-coordinate, theta-angle and velocity.
 In principle it shows the pose of the car during the simulation step at different points in time (Acts like a Simulation inside a Simulation). The number of points between the startpoint and endpoint of the simulation step is not fixed! So it can be possibly just one new pose which would be only one row added to the current vehicle state.

@@ -2,7 +2,7 @@ For Understanding how to implement our GAIL-agent, it is critical to know the sy
 
 The Simulation in BARK follows the simple pattern of repetitive processing the activities of Planning and Execution for all cars (in the following more generally defined as agents) in a sequential manner for a specified number of steps. For each simulation-step its size has to be defined in fractions of a second. At the moment it´s only possible to define a uniform step size for the whole simulation. This is also shown in the following graphic.
 
-![Simulation_Process_Overview](https://user-images.githubusercontent.com/39998047/82323562-887b7780-99d8-11ea-8020-9d5957e8b58a.png)
+![Simulation_Process_Overview](https://user-images.githubusercontent.com/39998047/82324663-4bb08000-99da-11ea-9dd8-2683618857a3.png)
 
 For running the actual raw simulation only the configured world and it´s Step()-Function is needed. An overview for this function is given below.
 

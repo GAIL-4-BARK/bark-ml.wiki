@@ -34,12 +34,10 @@ After the trajectory is generated the last action, which was conducted to reach 
 (1) Inside the DoExecution-Function is first a simple loop over all the agents in the AgentMap of "NewWorld", where the lastest state from the optimized trajectory of the execution model is taken and combined with the last action stored in the behavior model to an State-Action Pair. This is then pushed into the history-list of the agent. The length of the history is limited, so in case of overloading the eraliest pairs will be deleted.
 (2) Every Agent which behavior-status has expired or is outside of the map area will be erased from the AgentMap.
 
-Sum-Up for the GAIL-Team:
-Input for the agent:
-* observed world - but we might have to restrict the access inside the object as it holds all information of the current world (all other agents, its states and actions + the map).
-Needed output of the agent: 
-* one new state as a trajectory is enough
-* also need to specify one last action
+Important insights:
+* only one next state as trajectory + one action is enough as parameter from behavior model in simulation
+* syntax / content required from the system
+* system don´t check the movement in between startpoint and endpoint in simulation step
 
 
 

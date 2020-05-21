@@ -54,8 +54,51 @@ __step__(action): This is a function which is also implemented for every environ
 
 In this respect, no very difficult interfacing between BARK-ml and tf2rl is needed. At the beginning the GAIL agent can be instantiated based on the environments observation and action specification (`env.observation_spec()` and `env.action_spec()`). After that the interaction with the environment is relatively straightforward through the `RuntimeRL` class. 
 
-An important thing to do is to extract expert observation-action pairs from the interaction dataset and store them in a `.pkl` file as it is stored in tf2rl. Then these expert observation-action pairs can be easily read from this file by the GAIL agent during training. 
-
+An important thing to do is to extract expert observation-action pairs from the interaction dataset and store them in a `.pkl` file as it is stored in tf2rl. Then these expert observation-action pairs can be easily read from this file by the GAIL agent during training. <br>
+The object needed for a `.pkl` file has to look like this: <br>
+```
+Type: <class 'dict'> with Length: 5
+Key: "obs" yields Type <class 'numpy.ndarray'> of Length 1000
+         [ 0.10522129 -0.99444884  0.41656697]
+         [ 0.08667339 -0.9962368  -0.3726831 ] 
+         [ 0.02263435 -0.9997438  -1.2829199 ] 
+         [-0.08754287 -0.99616075 -2.205827  ] 
+         [-0.24343088 -0.96991825 -3.1649303 ] 
+         .
+         .
+Key: "next_obs" yields Type <class 'numpy.ndarray'> of Length 1000
+         [ 0.08667339 -0.9962368  -0.3726831 ] ### same as data['obs'][1] ###
+         [ 0.02263435 -0.9997438  -1.2829199 ] ### same as data['obs'][1] ###
+         [-0.08754287 -0.99616075 -2.205827  ] ### same as data['obs'][1] ###
+         [-0.24343088 -0.96991825 -3.1649303 ] ### same as data['obs'][1] ###
+         [-0.43751165 -0.8992127  -4.138559  ] ### same as data['obs'][1] ###
+         .
+         .
+Key: "act" yields Type <class 'numpy.ndarray'> of Length 1000
+         [-0.28942305]
+         [-1.0870609]
+         [-1.1539961]
+         [-1.4132171]
+         [-1.6412679]
+         .
+         .
+Key: "rew" yields Type <class 'numpy.ndarray'> of Length 1000
+         [-2.164775]
+         [-2.2173686]
+         [-2.5627196]
+         [-3.2390256]
+         [-4.3047633]
+         .
+         .
+Key: "done" yields Type <class 'numpy.ndarray'> of Length 1000
+         [0.]
+         [0.]
+         [0.]
+         [0.]
+         [0.]
+         .
+         .
+```
 
 
 

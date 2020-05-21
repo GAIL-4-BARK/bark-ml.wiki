@@ -4,7 +4,7 @@
 * __environment__: The whole world containing the agent it self. In BARK this is the `World` object.
 * __agent state__: The state of the agent in the control theory sense. (e.g. position, velocity, orientation...)
 * __environment state__: every state of the environment. (including the states of every agent)
-* __observation__: The part of the environment state that the agent can sense. It can also contain deduced metrics such that the distance of the next vehicle from the agent. This is deduced from the position of the two vehicles.
+* __observation__: The part of the environment state that the agent can sense. It can also contain deduced metrics such as the distance of the next vehicle from the agent. This is deduced from the position of the two vehicles.
 * __action__: The act through which the agent is able to influence the environment. (e.g. steering angle and acceleration in the case of the `SingletrackModel`)
 * __step__: During which the agent receives an observation, acts based on this observation and hence gets into a new state.
 *__episode__: An episode is a series of steps. An episode either ends if the agent has reached its goal or if the maximum number of steps in the episode is exceeded.

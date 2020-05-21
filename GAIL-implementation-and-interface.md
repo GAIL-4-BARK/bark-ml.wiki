@@ -58,23 +58,23 @@ An important thing to do is to extract expert observation-action pairs from the 
 The object needed for a `.pkl` file has to look like this: <br>
 ```
 Type: <class 'dict'> with Length: 5
-Key: "obs" yields Type <class 'numpy.ndarray'> of Length 1000
+Key: "obs" yields Type <class 'numpy.ndarray'> of Shape (1000, 3)
          [ 0.10522129 -0.99444884  0.41656697]
-         [ 0.08667339 -0.9962368  -0.3726831 ] 
-         [ 0.02263435 -0.9997438  -1.2829199 ] 
-         [-0.08754287 -0.99616075 -2.205827  ] 
-         [-0.24343088 -0.96991825 -3.1649303 ] 
+         [ 0.08667339 -0.9962368  -0.3726831 ]
+         [ 0.02263435 -0.9997438  -1.2829199 ]
+         [-0.08754287 -0.99616075 -2.205827  ]
+         [-0.24343088 -0.96991825 -3.1649303 ]
          .
          .
-Key: "next_obs" yields Type <class 'numpy.ndarray'> of Length 1000
-         [ 0.08667339 -0.9962368  -0.3726831 ] ### same as data['obs'][1] ###
-         [ 0.02263435 -0.9997438  -1.2829199 ] ### same as data['obs'][2] ###
-         [-0.08754287 -0.99616075 -2.205827  ] ### same as data['obs'][3] ###
-         [-0.24343088 -0.96991825 -3.1649303 ] ### same as data['obs'][4] ###
-         [-0.43751165 -0.8992127  -4.138559  ] ### same as data['obs'][5] ###
+Key: "next_obs" yields Type <class 'numpy.ndarray'> of Shape (1000, 3)
+         [ 0.08667339 -0.9962368  -0.3726831 ]
+         [ 0.02263435 -0.9997438  -1.2829199 ]
+         [-0.08754287 -0.99616075 -2.205827  ]
+         [-0.24343088 -0.96991825 -3.1649303 ]
+         [-0.43751165 -0.8992127  -4.138559  ]
          .
          .
-Key: "act" yields Type <class 'numpy.ndarray'> of Length 1000
+Key: "act" yields Type <class 'numpy.ndarray'> of Shape (1000, 1)
          [-0.28942305]
          [-1.0870609]
          [-1.1539961]
@@ -82,7 +82,7 @@ Key: "act" yields Type <class 'numpy.ndarray'> of Length 1000
          [-1.6412679]
          .
          .
-Key: "rew" yields Type <class 'numpy.ndarray'> of Length 1000
+Key: "rew" yields Type <class 'numpy.ndarray'> of Shape (1000, 1)
          [-2.164775]
          [-2.2173686]
          [-2.5627196]
@@ -90,7 +90,7 @@ Key: "rew" yields Type <class 'numpy.ndarray'> of Length 1000
          [-4.3047633]
          .
          .
-Key: "done" yields Type <class 'numpy.ndarray'> of Length 1000
+Key: "done" yields Type <class 'numpy.ndarray'> of Shape (1000, 1)
          [0.]
          [0.]
          [0.]

@@ -68,10 +68,10 @@ Key: "obs" yields Type <class 'numpy.ndarray'> of Length 1000
          .
 Key: "next_obs" yields Type <class 'numpy.ndarray'> of Length 1000
          [ 0.08667339 -0.9962368  -0.3726831 ] ### same as data['obs'][1] ###
-         [ 0.02263435 -0.9997438  -1.2829199 ] ### same as data['obs'][1] ###
-         [-0.08754287 -0.99616075 -2.205827  ] ### same as data['obs'][1] ###
-         [-0.24343088 -0.96991825 -3.1649303 ] ### same as data['obs'][1] ###
-         [-0.43751165 -0.8992127  -4.138559  ] ### same as data['obs'][1] ###
+         [ 0.02263435 -0.9997438  -1.2829199 ] ### same as data['obs'][2] ###
+         [-0.08754287 -0.99616075 -2.205827  ] ### same as data['obs'][3] ###
+         [-0.24343088 -0.96991825 -3.1649303 ] ### same as data['obs'][4] ###
+         [-0.43751165 -0.8992127  -4.138559  ] ### same as data['obs'][5] ###
          .
          .
 Key: "act" yields Type <class 'numpy.ndarray'> of Length 1000

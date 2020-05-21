@@ -58,6 +58,7 @@ An important thing to do is to extract expert observation-action pairs from the 
 The object needed for a `.pkl` file has to look like this: <br>
 ```
 Type: <class 'dict'> with Length: 5
+
 Key: "obs" yields Type <class 'numpy.ndarray'> of Shape (1000, 3)
          [ 0.10522129 -0.99444884  0.41656697]
          [ 0.08667339 -0.9962368  -0.3726831 ]

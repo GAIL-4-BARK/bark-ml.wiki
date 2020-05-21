@@ -55,7 +55,7 @@ __step__(action): This is a function which is also implemented for every environ
 In this respect, no very difficult interfacing between BARK-ml and tf2rl is needed. At the beginning the GAIL agent can be instantiated based on the environments observation and action specification (`env.observation_spec()` and `env.action_spec()`). After that the interaction with the environment is relatively straightforward through the `RuntimeRL` class. 
 
 An important thing to do is to extract expert observation-action pairs from the interaction dataset and store them in a `.pkl` file as it is stored in tf2rl. Then these expert observation-action pairs can be easily read from this file by the GAIL agent during training. <br>
-The object needed for a `.pkl` file has to look like this: <br>
+The object needed for a `.pkl` file has to look like this (in the GAIL example script 20 similar files are used): <br>
 ```
 Type: <class 'dict'> with Length: 5
 

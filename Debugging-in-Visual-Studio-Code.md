@@ -1,3 +1,7 @@
+# This information is currently outdated!!!
+
+***
+
 ## Prerequisites and opening VS Code
 * Open terminal emulator 
 * Switch to your bark-ml repository clone: 

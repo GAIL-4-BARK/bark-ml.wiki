@@ -9,10 +9,17 @@ Please try to keep the changes within a branch as small as possible, but as big 
 ### Commands
 
 ```
-git checkout master                // Switches to the master branch (You can also use any other branch if you want)
-git pull                           // Copies all remote changes into your local repository
-git checkout -b <new-branch-name>  // Creates a new branch (Currently only on your machine)
-git push                           // Tries to push the branch to the server (Will always fail; See below)
+# Switch to the master branch (You can also use any other branch if you want)
+git checkout master
+
+# Copies all remote changes into your local repository
+git pull
+
+# Creates a new branch (Currently only on your machine)
+git checkout -b <new-branch-name>
+
+# Tries to push the branch to the server (Will always fail; See below)
+git push
 ```
 The `git push` command produces an error message in which the whole command to push a new branch is specified. 
 I find it more convenient to just do `git push` and then copy and paste the command from the message, but you can also directly do
@@ -29,16 +36,21 @@ Nonetheless it is best to push as often as possible as the code on the server ca
 
 ### Commands
 ```
-cd <bark-ml-root-directory>        // Switch to the bark-ml root directory
-git add .                          // Adds all files that are not in the .gitignore to the current staging
+# Switch to the bark-ml root directory
+cd <bark-ml-root-directory>
+
+# Adds all files that are not in the .gitignore to the current staging
+git add .
 ``` 
 Now you have all your changes added to the staging. Git will then add everything to your next commit. You can view which files are currently added with `git status`.
 
 To then create a commit with all the changes call one of the following:  
 ```
-git commit                         // Creates a new commit and opens your default editor to write a commit message
+# Creates a new commit and opens your default editor to write a commit message
+git commit
 
-git commit -m "<commit message>"   // Creates a new commit without an editor but directly sets the commit message
+# Creates a new commit without an editor but directly sets the commit message
+git commit -m "<commit message>"
 ``` 
 
 

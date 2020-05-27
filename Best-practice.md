@@ -12,13 +12,13 @@ Please try to keep the changes within a branch as small as possible, but as big 
 # Switch to the master branch (You can also use any other branch if you want)
 git checkout master
 
-# Copies all remote changes into your local repository
+# Copy all remote changes into your local repository
 git pull
 
-# Creates a new branch (Currently only on your machine)
+# Create a new branch (Currently only on your machine)
 git checkout -b <new-branch-name>
 
-# Tries to push the branch to the server (Will always fail; See below)
+# Try to push the branch to the server (Will always fail; See below)
 git push
 ```
 The `git push` command produces an error message in which the whole command to push a new branch is specified. 
@@ -39,17 +39,17 @@ Nonetheless it is best to push as often as possible as the code on the server ca
 # Switch to the bark-ml root directory
 cd <bark-ml-root-directory>
 
-# Adds all files that are not in the .gitignore to the current staging
+# Add all files that are not in the .gitignore to the current staging
 git add .
 ``` 
 Now you have all your changes added to the staging. Git will then add everything to your next commit. You can view which files are currently added with `git status`.
 
 To then create a commit with all the changes call one of the following:  
 ```
-# Creates a new commit and opens your default editor to write a commit message
+# Create a new commit and open your default editor to write a commit message
 git commit
 
-# Creates a new commit without an editor but directly sets the commit message
+# Create a new commit without an editor but directly set the commit message
 git commit -m "<commit message>"
 ``` 
 

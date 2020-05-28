@@ -89,3 +89,29 @@ bazel build //groceries:groceries
 # Equal to the line above; You can omit the binary name if it is the same as the package name
 bazel build //groceries
 ```
+
+## BUILD.bazel
+```
+load("@rules_java//java:defs.bzl", "java_binary", "java_library", "java_test")
+
+package(default_visibility = ["//visibility:public"])
+
+# An alias defines an command identifier that can be then used to execute what is specified in actual
+# alias can only be defined in BUILD.bazel, not in WORKSPACE
+# 
+# In this case the jdk identifier will later pick the correct jkd_ target based on the platform
+# no_match_error is printed if your platform does not match any of the select options
+alias(
+    name = "jdk",
+    actual = select(
+        {
+            "@bazel_tools//src/conditions:darwin": "@jdk8_macos//:jdk",
+            "@bazel_tools//src/conditions:darwin_x86_64": "@jdk8_macos//:jdk",
+            "@bazel_tools//src/conditions:linux_x86_64": "@jdk8_linux//:jdk",
+            "@bazel_tools//src/conditions:windows": "@jdk8_windows//:jdk",
+        },
+        no_match_error = "Could not find a JDK for host execution environment, please explicitly" +
+                         " provide one using `--host_javabase.`",
+    ),
+)
+```

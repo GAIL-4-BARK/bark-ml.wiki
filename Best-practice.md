@@ -3,7 +3,7 @@ We use Github as it gives us the flexibility to work on the same code simultaneo
 
 Additionally we can save our work periodically to prevent data loss and keep it up to date with the original bark-ml repository.
 
-The general Github workflow is as following:
+The general Github file status lifecyle is as following:
 
 ![Github workflow chart](https://www.ericmichaelstone.com/wp-content/uploads/2009/10/git_file_status_lifecycle.jpg)
 
@@ -29,7 +29,11 @@ git commit -a           // Adds all files to the commit
 git push
 ```
 
-## Create feature branch
+## Feature branches
+The general workflow is really nice explained in this 
+[Github workflow introduction](https://guides.github.com/introduction/flow/). 
+You create your branch, make changes, create a pull request, have someone review your changes, incorporate the feedback, have it reviewed again and then merge the new code to the master branch.
+ 
 For every feature we implement we need to create a new branch. A feature is not a high level view or complete concept, but rather small sized changes that add a specific functionality. 
 
 In our project a branch can be to implement the discriminator, the generator, gail library classes for agents and runners, a new test example script or the integration of the dataset. 
@@ -57,6 +61,8 @@ I find it more convenient to just do `git push` and then copy and paste the comm
 git push --set-upstream origin <new-branch-name>
 ``` 
 
+## Add and remove files to the staging
+
 ## Commit changes
 Whenever you have added changes to your branch you can create commits that act as save points. The commits display a history of your work which documents what you have done. Additionally a commit has a message specified which shows up in the history. This message should describe what you have done from a high level perspective, not from a code perspective. A good commit message is for example: _Added part XY for feature Z_.
 
@@ -83,7 +89,9 @@ git commit
 git commit -m "<commit message>"
 ``` 
 
-
+## Helpful resources
+* [Git ready (German)](http://de.gitready.com/)
+* [Git ready (English)](http://gitready.com/)
 
 ***
 

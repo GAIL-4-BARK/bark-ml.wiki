@@ -104,18 +104,22 @@ git push
 ## Create a pull request
 A pull request is the place where all your commits, comments and discussions relating to a feature branch reside. Open a new pull request for every branch that you want to be merged into master later.
 
-You open a pull request via [Create a pull request](https://github.com/GAIL-4-BARK/bark-ml/pulls).
+You open a pull request via [Create a pull request](https://github.com/GAIL-4-BARK/bark-ml/pulls). The procedure is shown below.
 
-And then follow the procedure as shown:
+Important is to set the assignee to yourself, the reviewer to someone from your team and to set the project to our GAIL 4 BARK project.
 
 ![Create a request gif](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/create_pull_request.gif)
 
 ***
+
+## Review and discuss your changes
+When your changes are pushed and your pull request is created you set
+
+***
+
 
 ## Helpful resources
 * [Git ready (German)](http://de.gitready.com/)
 * [Git ready (English)](http://gitready.com/)
 
 ***
-
-# Workflow

@@ -72,3 +72,16 @@ go_binary(
     visibility = ["//visibility:public"],  # Visibility of the binary inside of the Bazel build system
 )
 ```
+
+# Actually building
+Build from where the WORKSPACE file is located.
+```
+# Build everything that can be build
+bazel build '...'
+
+# Build the binary groceries inside the groceries directory
+bazel build //groceries:groceries
+
+# Equal to the line above; You can omit the binary name if it is the same as the package name
+bazel build //groceries
+```

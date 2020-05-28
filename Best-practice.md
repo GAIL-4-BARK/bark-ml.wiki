@@ -177,7 +177,7 @@ If now your implementation of the new feature is finished, the reviewer has no f
 
 Please ask Marcel Bruckner if you are unsure if you do it correct, he is always happy to help!
 
-If you feel secure with merging, then what you do:
+If you feel secure with merging, then you do:
 
 ```
 # Switch to master
@@ -190,6 +190,7 @@ git merge <your-branch>
 ***
 
 ## Helpful resources
+* [git-scm](https://git-scm.com/docs)
 * [Git ready (German)](http://de.gitready.com/)
 * [Git ready (English)](http://gitready.com/)
 * [Atlassian Git Tutorial](https://www.atlassian.com/de/git/tutorials/)

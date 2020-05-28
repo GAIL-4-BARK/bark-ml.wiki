@@ -16,7 +16,7 @@ workspace(name = "<your-workspace-name>")
 # @bazel_tools is the bazel built in toolkit
 load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
 
-# Here the http_archive identifier is used
+# Here the http_archive identifier is used to import go as an example
 # _name_ specifies the identifier which we can later use in the BUILD files
 # sha256 and urls is specified by the archive maintainers
 http_archive(
@@ -26,6 +26,19 @@ http_archive(
         "https://storage.googleapis.com/bazel-mirror/github.com/bazelbuild/rules_go/releases/download/v0.20.3/rules_go-v0.20.3.tar.gz",
         "https://github.com/bazelbuild/rules_go/releases/download/v0.20.3/rules_go-v0.20.3.tar.gz",
     ],
+)
+
+# Bazel is non recursive for security reasons
+# To load the dependencies of a archive we need to load them by hand
+# The dependencies are written in the load function using a varargs syntax
+# JavaScript equivalent is _import { go_register_toolchains, go_rules_dependencies } from "io_bazel_rules_go"_
+# See how @io_bazel_rules_go is the same as the name in the http_archive call
+load("@io_bazel_rules_go//go:deps.bzl", "go_register_toolchains", "go_rules_dependencies")
+
+go_rules_dependencies()
+
+go_register_toolchains(
+    go_version = "1.13.4",  # Defaults to latest
 )
 ```
 

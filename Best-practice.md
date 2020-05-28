@@ -1,4 +1,34 @@
 # Github
+We use Github as it gives us the flexibility to work on the same code simultaneously without interrupting each other. We can collaborate to the project by implementing different features each on our own and then add the finished implementations to our shared master branch.
+
+Additionally we can save our work periodically to prevent data loss and keep it up to date with the original bark-ml repository.
+
+The general Github workflow is as following:
+
+![Github workflow chart](https://www.ericmichaelstone.com/wp-content/uploads/2009/10/git_file_status_lifecycle.jpg)
+
+Which looks on the command line like:
+```
+# Pull to get all changes that may be made on the branch from elsewhere
+git pull
+
+# Create a new file (This can also be done in VS Code or any other editor)
+touch new_file.py            
+
+# Edit the new file (Again in any editor)
+vim new_file.py
+
+# Add the file to the staging area
+git add new_file.py
+
+# Create a commit (Choose one of the two commands)
+git commit new_file.py  // Adds only the new_file.py to the commit
+git commit -a           // Adds all files to the commit
+
+# Push the local changes to the server
+git push
+```
+
 ## Create feature branch
 For every feature we implement we need to create a new branch. A feature is not a high level view or complete concept, but rather small sized changes that add a specific functionality. 
 
@@ -32,7 +62,7 @@ Whenever you have added changes to your branch you can create commits that act a
 
 The commits are stored on your local machine until you push them. They don't need to be pushed to the server directly, but there can be made multiple commits locally and then, when you finish your work for the day, you can push all commits to the server.
 
-Nonetheless it is best to push as often as possible as the code on the server can never be lost and all other group members can see your changes.
+Nonetheless it is best to push as often as possible as the code on the server can never be lost and all other group members can see your changes. But please also don't create a commit for every single line of code, as it extends the history unnecessarily and makes it hard to later on reconstruct the work you have done.
 
 ### Commands
 ```

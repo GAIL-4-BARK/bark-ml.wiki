@@ -11,7 +11,7 @@ workspace(name = "<your-workspace-name>")
 
 # Loads the http_archive identifier
 # http_archive is responsible to load packages from somewhere on the internet into the project
-# JavaScript equivalent is _import { http_archive } from "bazel_toolkit";
+# JavaScript equivalent is _import { http_archive } from "bazel_toolkit"_
 #
 # @bazel_tools is the bazel built in toolkit
 load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")

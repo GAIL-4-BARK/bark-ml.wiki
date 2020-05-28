@@ -1,6 +1,10 @@
 ### Bazel
-Bazel is based on the language _Starlark_ language. It's inspired by python 3, but differs in some cases.  
+Bazel is based on the language _Starlark_ language. It's inspired by python3, but differs in some cases.  
 [In depth Starlark explanation](https://docs.bazel.build/versions/master/skylark/language.html)
+
+I take the information from: 
+* [BazelCon 2019 Day 2: Half-Day Bazel Bootcamp (Part 1)](https://www.youtube.com/watch?v=BGOEq5FdNUQ)
+* [BazelCon 2019 Day 2: Half-Day Bazel Bootcamp (Part 2)](https://www.youtube.com/watch?v=1KbfkOWO-DY)
 
 ## WORKSPACE
 Defines what goes into the project from the outside world.

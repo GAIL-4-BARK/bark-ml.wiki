@@ -49,7 +49,7 @@ go_register_toolchains(
 
 ```
 
-## BUILD
+## BUILD.bazel
 Defines what happens inside of the project.
 
 ```
@@ -71,27 +71,8 @@ go_binary(
     embed = [":go_default_library"],       # Import the go_default_library, the : says that it resides in the same module folder
     visibility = ["//visibility:public"],  # Visibility of the binary inside of the Bazel build system
 )
-```
 
-# Actually building
-Build from where the WORKSPACE file is located.
-```
-# Build everything that can be build
-bazel build '...'
-```
-
-```
-# Build the binary groceries inside the groceries directory
-bazel build //groceries:groceries
-```
-
-```
-# Equal to the line above; You can omit the binary name if it is the same as the package name
-bazel build //groceries
-```
-
-## BUILD.bazel
-```
+# ------------------ Unrelated to previous, but nice to see ------------------------------
 load("@rules_java//java:defs.bzl", "java_binary", "java_library", "java_test")
 
 package(default_visibility = ["//visibility:public"])
@@ -114,4 +95,21 @@ alias(
                          " provide one using `--host_javabase.`",
     ),
 )
+```
+
+# Actually building
+Build from where the WORKSPACE file is located.
+```
+# Build everything that can be build
+bazel build '...'
+```
+
+```
+# Build the binary groceries inside the groceries directory
+bazel build //groceries:groceries
+```
+
+```
+# Equal to the line above; You can omit the binary name if it is the same as the package name
+bazel build //groceries
 ```

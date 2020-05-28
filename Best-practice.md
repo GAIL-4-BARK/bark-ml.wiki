@@ -172,9 +172,26 @@ If there are problems where you are not sure which code parts to keep, ask Marce
 
 ***
 
+## Merge master
+If now your implementation of the new feature is finished, the reviewer has no feedback anymore, all tests pass and master is merged into your feature branch, it is finally time to merge the branch into master.
+
+Please ask Marcel Bruckner if you are unsure if you do it correct, he is always happy to help!
+
+If you feel secure with merging, then what you do:
+
+```
+# Switch to master
+git checkout master
+
+# Merge your feature branch into master
+git merge <your-branch> 
+```
+
+***
 
 ## Helpful resources
 * [Git ready (German)](http://de.gitready.com/)
 * [Git ready (English)](http://gitready.com/)
+* [Atlassian Git Tutorial](https://www.atlassian.com/de/git/tutorials/)
 
 ***

@@ -67,8 +67,8 @@ go_library(
 
 # A binary is something that can be explicitly run
 go_binary(
-    name = "groceries",                   # Name of the binary 
-    embed = [":go_default_library"],      # Import the go_default_library, the : says that it resides in the same module folder
-    visibility = ["//visibility:public"], # Visibility of the binary inside of the Bazel build system
+    name = "groceries",                    # Name of the binary 
+    embed = [":go_default_library"],       # Import the go_default_library, the : says that it resides in the same module folder
+    visibility = ["//visibility:public"],  # Visibility of the binary inside of the Bazel build system
 )
 ```

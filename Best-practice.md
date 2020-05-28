@@ -113,7 +113,15 @@ Important is to set the assignee to yourself, the reviewer to someone from your 
 ***
 
 ## Review and discuss your changes
-When your changes are pushed and your pull request is created you set
+When your changes are pushed and your pull request is created you should have specified a reviewer. The task of the reviewer is now to open the pull request, check your changes and give you feedback or approve the work.
+
+The first step is to see if all checks are working correct. We should have all tests working at all time and you should have a close look if there is one not working. The CI will give you the stack traces on the failing tests. We only merge to master if all tests work as expected.
+
+Furthermore it is really important that the new implemented code is tested thoroughly. So look through the changes files, see if there are test files for the new changes and give feedback if there are no tests or if they should be extended.
+
+Ask Marcel Bruckner if there are failing checks and you are not sure if they fail on purpose.
+
+![Review process](https://raw.githubusercontent.com/GAIL-4-BARK/bark-ml/25d63130ba11b8b8cf30eeec7212b0680206eed7/docs/images/review/review_process.gif)
 
 ***
 

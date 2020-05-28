@@ -29,10 +29,20 @@ git commit -a           // Adds all files to the commit
 git push
 ```
 
+***
+
+## Get the status of your work
+At any point you can get the status of your work. This shows you which files are modified, but not yet added to git, the ones already added, how many commits there are to pull or push and many more information.
+```
+git status
+```
+
 ## Feature branches
 The general workflow is really nice explained in this 
 [Github workflow introduction](https://guides.github.com/introduction/flow/). 
-You create your branch, make changes, create a pull request, have someone review your changes, incorporate the feedback, have it reviewed again and then merge the new code to the master branch.
+The main point is:
+
+![Github work flow](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/github_workflow.png)
  
 For every feature we implement we need to create a new branch. A feature is not a high level view or complete concept, but rather small sized changes that add a specific functionality. 
 
@@ -61,12 +71,15 @@ I find it more convenient to just do `git push` and then copy and paste the comm
 git push --set-upstream origin <new-branch-name>
 ``` 
 
+***
+
 ## Add and remove files to the staging
 ### Add files to the staging
 Files need to be added for Github to know that it should track them.   
 ```
 git add <filename>  # Adds only the file
-git add -a          # Adds all files that were changed
+git add <folder>    # Adds the folder and all its sub directories
+git add .           # Adds all files that were changed in the current directory and all sub directories
 ```
 
 ### Remove files from staging
@@ -79,6 +92,7 @@ git rm <filename>
 rm <filename>
 ```
 
+***
 
 ## Commit changes
 Whenever you have added changes to your branch you can create commits that act as save points. The commits display a history of your work which documents what you have done. Additionally a commit has a message specified which shows up in the history. This message should describe what you have done from a high level perspective, not from a code perspective. A good commit message is for example: _Added part XY for feature Z_.
@@ -105,6 +119,8 @@ git commit
 # Create a new commit without an editor but directly set the commit message
 git commit -m "<commit message>"
 ``` 
+
+***
 
 ## Helpful resources
 * [Git ready (German)](http://de.gitready.com/)

@@ -138,6 +138,37 @@ The tasks now are to open the pull request and look at all the comments left in 
 Open [Github Actions](https://github.com/GAIL-4-BARK/bark-ml/actions) and see if the CI tests are working. If there are tests that fail, open them and look at the stacktraces. Try to fix the errors on your local machine and run `bazel test //...` to see if the tests now succeed locally. If they do, commit and push again to the server. 
 
 ## Merge in master
+Our feature branches should always be up to date with the current master. Therefore we merge the master branch into our branches to combine the changes on master with our changes.
+
+This ensures that when we later on merge our branch to master, the differences are as small as possible and that there are in the best case no merge conflicts.
+
+We now are at a branch where all changes are commited and pushed to the server.
+
+```
+# Switch to master
+git checkout master
+
+# Pull the remote changes
+git pull 
+
+# Back to your branch
+git checkout <your-branch>
+
+# Merge master into your branch
+git merge master
+```
+
+Hopefully this does not produces error. If it does, github provides a list of files that it could not merge automatically. Open these files in a code editor and  decide which parts to take from master and which from your branch. The erroneous parts look like:
+```
+<<<<<<< HEAD
+This is code from your branch that conflicts with the remote code
+=======
+This is remote code that wants to be merged into your branch 
+>>>>>>> new_branch_to_merge_later
+```
+Now you have to decide which parts to keep and then just remove the `<<<<<<< HEAD`, `=======`, `>>>>>>>` and unwanted code parts. 
+
+If there are problems where you are not sure which code parts to keep, ask Marcel Bruckner. **Please never hastly delete code that is not from you** unless you are totally sure that it is not needed anymore with your new changes. 
 
 ***
 

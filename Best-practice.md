@@ -3,31 +3,11 @@ We use Github as it gives us the flexibility to work on the same code simultaneo
 
 Additionally we can save our work periodically to prevent data loss and keep it up to date with the original bark-ml repository.
 
-The general Github file status lifecyle is as following:
+The general workflow is really nice explained in this 
+[Github workflow introduction](https://guides.github.com/introduction/flow/). 
+The main point is:
 
-![Github workflow chart](https://www.ericmichaelstone.com/wp-content/uploads/2009/10/git_file_status_lifecycle.jpg)
-
-Which looks on the command line like:
-```
-# Pull to get all changes that may be made on the branch from elsewhere
-git pull
-
-# Create a new file (This can also be done in VS Code or any other editor)
-touch new_file.py            
-
-# Edit the new file (Again in any editor)
-vim new_file.py
-
-# Add the file to the staging area
-git add new_file.py
-
-# Create a commit (Choose one of the two commands)
-git commit new_file.py  // Adds only the new_file.py to the commit
-git commit -a           // Adds all files to the commit
-
-# Push the local changes to the server
-git push
-```
+![Github work flow](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/github_workflow.png)
 
 ***
 
@@ -37,13 +17,7 @@ At any point you can get the status of your work. This shows you which files are
 git status
 ```
 
-## Feature branches
-The general workflow is really nice explained in this 
-[Github workflow introduction](https://guides.github.com/introduction/flow/). 
-The main point is:
-
-![Github work flow](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/github_workflow.png)
- 
+## Create feature branches 
 For every feature we implement we need to create a new branch. A feature is not a high level view or complete concept, but rather small sized changes that add a specific functionality. 
 
 In our project a branch can be to implement the discriminator, the generator, gail library classes for agents and runners, a new test example script or the integration of the dataset. 
@@ -101,24 +75,29 @@ The commits are stored on your local machine until you push them. They don't nee
 
 Nonetheless it is best to push as often as possible as the code on the server can never be lost and all other group members can see your changes. But please also don't create a commit for every single line of code, as it extends the history unnecessarily and makes it hard to later on reconstruct the work you have done.
 
+![Github workflow chart](https://www.ericmichaelstone.com/wp-content/uploads/2009/10/git_file_status_lifecycle.jpg)
+
 ### Commands
 ```
-# Switch to the bark-ml root directory
-cd <bark-ml-root-directory>
+# Pull to get all changes that may be made on the branch from elsewhere
+git pull
 
-# Add all files that are not in the .gitignore to the current staging
-git add .
-``` 
-Now you have all your changes added to the staging. Git will then add everything to your next commit. You can view which files are currently added with `git status`.
+# Create a new file (This can also be done in VS Code or any other editor)
+touch new_file.py            
 
-To then create a commit with all the changes call one of the following:  
+# Edit the new file (Again in any editor)
+vim new_file.py
+
+# Add the file to the staging area
+git add new_file.py
+
+# Create a commit (Choose one of the two commands)
+git commit new_file.py  // Adds only the new_file.py to the commit
+git commit -a           // Adds all files to the commit
+
+# Push the local changes to the server
+git push
 ```
-# Create a new commit and open your default editor to write a commit message
-git commit
-
-# Create a new commit without an editor but directly set the commit message
-git commit -m "<commit message>"
-``` 
 
 ***
 

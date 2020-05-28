@@ -117,11 +117,18 @@ When your changes are pushed and your pull request is created you should have sp
 
 The first step is to see if all checks are working correct. We should have all tests working at all time and you should have a close look if there is one not working. The CI will give you the stack traces on the failing tests. We only merge to master if all tests work as expected.
 
-Furthermore it is really important that the new implemented code is tested thoroughly. So look through the changes files, see if there are test files for the new changes and give feedback if there are no tests or if they should be extended.
+Furthermore it is really important that the new implemented code is tested thoroughly. So look through the changed files, see if there are test files for the new changes and give feedback if there are no tests or if they should be extended.
 
 Ask Marcel Bruckner if there are failing checks and you are not sure if they fail on purpose.
 
 ![Review process](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/review/review_process.gif)
+
+### Rework
+When you are finished with the review inform the original creator so that he can start rework.
+
+The tasks now are to open the pull request and look at all the comments left in the code. You then have to open the branch on your local machine, add the feedback of the reviewer to the code and push again. After that inform the reviewer again and start a new review-rework cycle until everything is fine.
+
+![Rework](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/review/rework.png)
 
 ***
 

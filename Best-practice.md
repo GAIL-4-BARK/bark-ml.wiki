@@ -121,7 +121,7 @@ Furthermore it is really important that the new implemented code is tested thoro
 
 Ask Marcel Bruckner if there are failing checks and you are not sure if they fail on purpose.
 
-![Review process](https://raw.githubusercontent.com/GAIL-4-BARK/bark-ml/25d63130ba11b8b8cf30eeec7212b0680206eed7/docs/images/review/review_process.gif)
+![Review process](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/review/review_process.gif)
 
 ***
 

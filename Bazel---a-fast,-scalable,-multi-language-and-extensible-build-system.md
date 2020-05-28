@@ -35,11 +35,18 @@ http_archive(
 # See how @io_bazel_rules_go is the same as the name in the http_archive call
 load("@io_bazel_rules_go//go:deps.bzl", "go_register_toolchains", "go_rules_dependencies")
 
+# Invoke the imported dependencies
 go_rules_dependencies()
 
+# Invoke the imported dependencies
+# Adds the go compiler to the project and makes go itself accessible
+# Like this the go language doesn't even have to be installed beforehand
+# The project is then completely independent of your systems go installation
 go_register_toolchains(
     go_version = "1.13.4",  # Defaults to latest
 )
+
+
 ```
 
 ## BUILD

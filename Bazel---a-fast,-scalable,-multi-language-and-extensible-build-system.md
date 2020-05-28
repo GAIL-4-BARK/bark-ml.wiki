@@ -58,8 +58,8 @@ load("@io_bazel_rules_go//go:def.bzl", "go_binary", "go_library")
 
 # A library groups code into a usable container
 go_library(
-    name = "go_default_library",
-    srcs = ["server.go"],       # List of files to compile
+    name = "go_default_library",                                # Name of the library
+    srcs = ["server.go"],                                       # List of files to compile
     importpath = "github.com/example/project/groceries",        # Go specific stuff
     visibility = ["//visibility:private"],                      # Visibility of the library inside of the Bazel build system
     deps = ["@com_github_mattn_go_slim//:go_default_library"],  # Dependency of the library to the go std lib
@@ -67,8 +67,8 @@ go_library(
 
 # A binary is something that can be explicitly run
 go_binary(
-    name = "groceries",
-    embed = [":go_default_library"],  # Import the go_default_library, the : says that it resides in the same module folder
-    visibility = ["//visibility:public"],
+    name = "groceries",                   # Name of the binary 
+    embed = [":go_default_library"],      # Import the go_default_library, the : says that it resides in the same module folder
+    visibility = ["//visibility:public"], # Visibility of the binary inside of the Bazel build system
 )
 ```

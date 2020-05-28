@@ -106,6 +106,10 @@ A pull request is the place where all your commits, comments and discussions rel
 
 You open a pull request via [Create a pull request](https://github.com/GAIL-4-BARK/bark-ml/pulls).
 
+And then follow the procedure as shown:
+
+![Create a request gif](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/create_pull_request.gif)
+
 ***
 
 ## Helpful resources

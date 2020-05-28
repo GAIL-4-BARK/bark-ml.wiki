@@ -17,7 +17,7 @@ At any point you can get the status of your work. This shows you which files are
 git status
 ```
 
-## Create feature branches 
+## Create a feature branch 
 For every feature we implement we need to create a new branch. A feature is not a high level view or complete concept, but rather small sized changes that add a specific functionality. 
 
 In our project a branch can be to implement the discriminator, the generator, gail library classes for agents and runners, a new test example script or the integration of the dataset. 
@@ -98,6 +98,13 @@ git commit -a           // Adds all files to the commit
 # Push the local changes to the server
 git push
 ```
+
+***
+
+## Create a pull request
+A pull request is the place where all your commits, comments and discussions relating to a feature branch reside. Open a new pull request for every branch that you want to be merged into master later.
+
+You open a pull request via [Create a pull request](https://github.com/GAIL-4-BARK/bark-ml/pulls).
 
 ***
 

@@ -11,13 +11,13 @@ workspace(name = "<your-workspace-name>")
 
 # Loads the http_archive identifier
 # http_archive is responsible to load packages from somewhere on the internet into the project
-# JavaScript equivalent is _import { http_archive } from "bazel_toolkit"_
+# JavaScript equivalent is import { http_archive } from "bazel_toolkit"
 #
 # @bazel_tools is the bazel built in toolkit
 load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
 
 # Here the http_archive identifier is used to import go as an example
-# _name_ specifies the identifier which we can later use in the BUILD files
+# name specifies the identifier which we can later use in the BUILD files
 # sha256 and urls is specified by the archive maintainers
 http_archive(
     name = "io_bazel_rules_go",
@@ -31,8 +31,8 @@ http_archive(
 # Bazel is non recursive for security reasons
 # To load the dependencies of a archive we need to load them by hand
 # The dependencies are written in the load function using a varargs syntax
-# JavaScript equivalent is _import { go_register_toolchains, go_rules_dependencies } from "io_bazel_rules_go"_
-# See how @io_bazel_rules_go is the same as the name in the http_archive call
+# JavaScript equivalent is import { go_register_toolchains, go_rules_dependencies } from "io_bazel_rules_go"
+# See how io_bazel_rules_go is the same as the name in the http_archive call
 load("@io_bazel_rules_go//go:deps.bzl", "go_register_toolchains", "go_rules_dependencies")
 
 # Invoke the imported dependencies
@@ -50,4 +50,25 @@ go_register_toolchains(
 ```
 
 ## BUILD
-Defines what happens inside of the project
+Defines what happens inside of the project.
+
+```
+# Load again some packages from io_bazel_rules_go which is loaded in the WORKSPACE
+load("@io_bazel_rules_go//go:def.bzl", "go_binary", "go_library")
+
+# A library groups code into a usable container
+go_library(
+    name = "go_default_library",
+    srcs = ["server.go"],       # List of files to compile
+    importpath = "github.com/example/project/groceries",        # Go specific stuff
+    visibility = ["//visibility:private"],                      # Visibility of the library inside of the Bazel build system
+    deps = ["@com_github_mattn_go_slim//:go_default_library"],  # Dependency of the library to the go std lib
+)
+
+# A binary is something that can be explicitly run
+go_binary(
+    name = "groceries",
+    embed = [":go_default_library"],  # Import the go_default_library, the : says that it resides in the same module folder
+    visibility = ["//visibility:public"],
+)
+```

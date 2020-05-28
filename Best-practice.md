@@ -75,6 +75,8 @@ The commits are stored on your local machine until you push them. They don't nee
 
 Nonetheless it is best to push as often as possible as the code on the server can never be lost and all other group members can see your changes. But please also don't create a commit for every single line of code, as it extends the history unnecessarily and makes it hard to later on reconstruct the work you have done.
 
+You should run the `bazel test //...` command before every push and look at the output if something broke or your code is failing somewhere unexpected.
+
 ![Github workflow chart](https://www.ericmichaelstone.com/wp-content/uploads/2009/10/git_file_status_lifecycle.jpg)
 
 ### Commands
@@ -129,6 +131,13 @@ When you are finished with the review inform the original creator so that he can
 The tasks now are to open the pull request and look at all the comments left in the code. You then have to open the branch on your local machine, add the feedback of the reviewer to the code and push again. After that inform the reviewer again and start a new review-rework cycle until everything is fine.
 
 ![Rework](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/review/rework.png)
+
+***
+
+## Run CI tests
+Open [Github Actions](https://github.com/GAIL-4-BARK/bark-ml/actions) and see if the CI tests are working. If there are tests that fail, open them and look at the stacktraces. Try to fix the errors on your local machine and run `bazel test //...` to see if the tests now succeed locally. If they do, commit and push again to the server. 
+
+## Merge in master
 
 ***
 

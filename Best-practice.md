@@ -62,6 +62,23 @@ git push --set-upstream origin <new-branch-name>
 ``` 
 
 ## Add and remove files to the staging
+### Add files to the staging
+Files need to be added for Github to know that it should track them.   
+```
+git add <filename>  # Adds only the file
+git add -a          # Adds all files that were changed
+```
+
+### Remove files from staging
+If you accidentally added a file that you created for example for trying out some code snippets and now want to remove again, as it is no code that we need for the project, you can do:
+```
+# Tells github to remove the file from the staging (Does not delete the file from disk)
+git rm <filename>   
+
+# Completely remove the file (This deletes the file without moving it to trash, be careful)
+rm <filename>
+```
+
 
 ## Commit changes
 Whenever you have added changes to your branch you can create commits that act as save points. The commits display a history of your work which documents what you have done. Additionally a commit has a message specified which shows up in the history. This message should describe what you have done from a high level perspective, not from a code perspective. A good commit message is for example: _Added part XY for feature Z_.

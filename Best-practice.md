@@ -7,7 +7,7 @@ The general workflow is really nice explained in this
 [Github workflow introduction](https://guides.github.com/introduction/flow/). 
 The main point is:
 
-![Github work flow](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/git/github_workflow.png)
+![Github work flow](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/images/git/github_workflow.png)
 
 ***
 
@@ -123,14 +123,14 @@ Furthermore it is really important that the new implemented code is tested thoro
 
 Ask Marcel Bruckner if there are failing checks and you are not sure if they fail on purpose.
 
-![Review process](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/git/review_process.gif)
+![Review process](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/images/git/review_process.gif)
 
 ### Rework
 When you are finished with the review inform the original creator so that he can start rework.
 
 The tasks now are to open the pull request and look at all the comments left in the code. You then have to open the branch on your local machine, add the feedback of the reviewer to the code and push again. After that inform the reviewer again and start a new review-rework cycle until everything is fine.
 
-![Rework](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/git/rework.png)
+![Rework](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/images/git/rework.png)
 
 ***
 
@@ -179,7 +179,7 @@ Please ask Marcel Bruckner if you are unsure if you do it correct, he is always 
 
 If you feel secure with merging, then you do:
 
-![Close pull request](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/git/close_pull_request.gif)
+![Close pull request](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/images/git/close_pull_request.gif)
 
 ***
 

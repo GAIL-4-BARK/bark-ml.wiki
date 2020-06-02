@@ -45,7 +45,7 @@ To create a new _run configuration_ for a python file that you want to debug (fo
     "console": "integratedTerminal",
     "env": 
         {
-            "PYTHONPATH": "${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/bark_project/python/:${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/bark_project:${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/bark_ml"
+             "PYTHONPATH": "${workspaceFolder}/bazel-bark-ml/bark_ml/commons/:${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/:${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/bark_project/:${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/bark_project/python/:${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/bark_ml/:${workspaceFolder}/bazel-bin/<PATH-TO-THE-PYTHON-FILE-THAT-YOU-WANT-TO-DEBUG-WITHOUT-.PY>.runfiles/bark_ml/python/"
         }
 },
 ```

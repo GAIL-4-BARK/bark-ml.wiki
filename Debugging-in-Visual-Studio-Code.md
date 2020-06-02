@@ -97,9 +97,9 @@ The finished **.vscode/launch.json** should then look like this:
 
 # Easier Usage
 
-I made a script to generate launch configurations. I currently await review to then merge it to master.
+I made a script to generate launch configurations. The script generates a finished config for the python file you specify, so you don't have to care anymore.
 
-In the meantime you can checkout the branch `marcel_bruckner/bazel_research` and run 
+I currently await review to then merge it to master. In the meantime you can checkout the branch `marcel_bruckner/bazel_research` and run 
 ```
 # Generic version with placeholder tags
 bazel run //utils/python:generate_launch_configuration

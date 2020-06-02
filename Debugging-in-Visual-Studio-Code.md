@@ -62,18 +62,17 @@ To create a new _run configuration_ for a python file that you want to debug (fo
 
 ***
 
-## Example: A _run configuration_ for _configurations/highway/configuration.py_
+## Example: A _run configuration_ for _examples/tfa.py_
 ```
 {
-    "name": "Python: Highway Configuration",
+    "name": "Python: examples/tfa",
     "type": "python",
     "request": "launch",
-    "program": "${workspaceFolder}/configurations/highway/configuration.py",
+    "program": "${workspaceFolder}/examples/tfa.py",
     "console": "integratedTerminal",
-    "env": 
-        {
-            "PYTHONPATH": "${workspaceFolder}/bazel-bin/configurations/highway/configuration.runfiles/bark_project/python/:${workspaceFolder}/bazel-bin/configurations/highway/configuration.runfiles/bark_project:${workspaceFolder}/bazel-bin/configurations/highway/configuration.runfiles/bark_ml"
-        }
+    "env": {
+        "PYTHONPATH": "${workspaceFolder}/bazel-bark-ml/bark_ml/commons/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_project/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_project/python/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_ml/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_ml/python/"
+    }
 },
 ```
 The finished **.vscode/launch.json** should then look like this:
@@ -82,15 +81,14 @@ The finished **.vscode/launch.json** should then look like this:
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Python: Highway Configuration",
+            "name": "Python: examples/tfa",
             "type": "python",
             "request": "launch",
-            "program": "${workspaceFolder}/configurations/highway/configuration.py",
+            "program": "${workspaceFolder}/examples/tfa.py",
             "console": "integratedTerminal",
-            "env": 
-                {
-                    "PYTHONPATH": "${workspaceFolder}/bazel-bin/configurations/highway/configuration.runfiles/bark_project/python/:${workspaceFolder}/bazel-bin/configurations/highway/configuration.runfiles/bark_project:${workspaceFolder}/bazel-bin/configurations/highway/configuration.runfiles/bark_ml"
-                }
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/bazel-bark-ml/bark_ml/commons/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_project/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_project/python/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_ml/:${workspaceFolder}/bazel-bin/examples/tfa.runfiles/bark_ml/python/"
+            }
         },
         {
             "name": ...

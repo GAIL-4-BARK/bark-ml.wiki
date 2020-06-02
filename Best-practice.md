@@ -110,7 +110,7 @@ You open a pull request via [Create a pull request](https://github.com/GAIL-4-BA
 
 Important is to set the assignee to yourself, the reviewer to someone from your team and to set the project to our GAIL 4 BARK project.
 
-![Create a request gif](https://github.com/GAIL-4-BARK/bark-ml/blob/best_practice_wiki/docs/images/git/create_pull_request.gif)
+![Create a request gif](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/images/git/create_pull_request.gif)
 
 ***
 

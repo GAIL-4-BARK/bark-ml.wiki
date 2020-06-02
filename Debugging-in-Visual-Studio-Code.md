@@ -1,7 +1,3 @@
-# This information is currently outdated!!!
-
-***
-
 ## Prerequisites and opening VS Code
 * Open terminal emulator 
 * Switch to your bark-ml repository clone: 
@@ -97,3 +93,18 @@ The finished **.vscode/launch.json** should then look like this:
 }
 ```
 
+***
+
+# Easier Usage
+
+I made a script to generate launch configurations. I currently await review to then merge it to master.
+
+In the meantime you can checkout the branch `marcel_bruckner/bazel_research` and run 
+```
+# Generic version with placeholder tags
+bazel run //utils/python:generate_launch_configuration
+
+# E.g. for the file 'examples/tfa.py'
+# Watch out for the double -- -- in the middle
+bazel run //utils/python:generate_launch_configuration -- --script_path="examples/tfa.py"
+```

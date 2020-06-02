@@ -24,7 +24,7 @@ VS Code stores the run configurations in a **.vscode/launch.json** file. If ther
 * Create a new **launch.json** file for the run configurations by clicking on **create a launch.json file**
 * Select **Python file** for the type of debug configuration
 
-  ![Create a new launch.json for the run configurations](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/create_launch_json.gif)
+  ![Create a new launch.json for the run configurations](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/create_launch_json.gif)
 
 ***
 
@@ -58,7 +58,7 @@ To create a new _run configuration_ for a python file that you want to debug (fo
 * Select a _run configuration_
 * Run the _run configuration_ by clicking on play (or hit F5)
 
-  ![Run a run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/debug_in_vs_code_wiki/docs/run_a_configuration.gif)
+  ![Run a run configuration](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/run_a_configuration.gif)
 
 ***
 

@@ -123,4 +123,10 @@ bazel build //groceries
 ## Testing
 ```
 bazel test <name-of-tests> --test_verbose_timeout_warnings --test_output=all
+
+# For example
+bazel test //bark_ml/tests/py_library_tf2rl_tests:generate_expert_trajectories_tests --test_verbose_timeout_warnings --test_output=all
+bazel test //bark_ml/tests/py_library_tf2rl_tests:load_expert_trajectories_tests --test_verbose_timeout_warnings --test_output=all
+
+bazel test :unit_tests --test_verbose_timeout_warnings --test_output=all
 ```

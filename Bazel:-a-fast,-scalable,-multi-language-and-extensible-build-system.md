@@ -117,3 +117,10 @@ bazel build //groceries:groceries
 # Equal to the line above; You can omit the binary name if it is the same as the package name
 bazel build //groceries
 ```
+
+***
+
+## Testing
+```
+bazel test <name-of-tests> --test_verbose_timeout_warnings --test_output=all
+```

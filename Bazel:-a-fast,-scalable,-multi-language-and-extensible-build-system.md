@@ -130,3 +130,15 @@ bazel test //bark_ml/tests/py_library_tf2rl_tests:load_expert_trajectories_tests
 
 bazel test :unit_tests --test_verbose_timeout_warnings --test_output=all
 ```
+
+## Directory creation in runtime in normal and in test mode
+
+- You can not specify dependency paths in a BUILD file, if the path does not exist already.
+- If you run bazel in test mode with sandbox, you can not create folders.
+- If you run bazel in test mode without sandbox, you can create folders.
+- If you run bazel in normal mode, with or without sandbox, you can create folders.
+
+So, to conclude:
+- build targets, which ARE NOT meant to be run in test mode, can be written in the BUILD files normally, every kind of dir making will be ok.
+- build targets, which ARE meant to be run in test mode, should be not be run in a sandbox, because then it can not create dirs. (Which is needed, since a timestamped dir is always created by tf2rl for logging)
+- In every case it is enough to specify the root dir under which every other dirs (expert_data, logs, models, params) can be found. (And where possibly some other dirs are going to be created in runtime.)

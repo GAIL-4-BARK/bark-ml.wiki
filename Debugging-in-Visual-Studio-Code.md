@@ -24,8 +24,6 @@ VS Code stores the run configurations in a **.vscode/launch.json** file. If ther
 
 ***
 
-# In depth explanation
-
 # Generate launch configuration script usage
 
 **For in depth information see below.**
@@ -43,6 +41,8 @@ bazel run //utils/python:generate_launch_configuration -- --script_path="example
 ***
 ***
 ***
+
+# In depth explanation
 
 ## Add a run configuration for a python file
 The following template is inserted into the **.vscode/launch.json** file. If there exists no **.vscode/launch.json** file see the previous section.  

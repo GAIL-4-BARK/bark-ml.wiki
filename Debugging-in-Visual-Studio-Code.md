@@ -30,6 +30,8 @@ VS Code stores the run configurations in a **.vscode/launch.json** file. If ther
 
 I made a script to generate launch configurations. The script generates a finished config for the python file you specify, so you don't have to care anymore.
 
+Just copy & paste the output of the script into the **launch.json** and run the specified file via VS Code.
+
 ```
 # Generic version with placeholder tags
 bazel run //utils/python:generate_launch_configuration

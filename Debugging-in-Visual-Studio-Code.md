@@ -1,7 +1,3 @@
-# See page bottom for easier usage
-
-***
-
 ## Prerequisites and opening VS Code
 * Open terminal emulator 
 * Switch to your bark-ml repository clone: 
@@ -26,6 +22,26 @@ VS Code stores the run configurations in a **.vscode/launch.json** file. If ther
 
   ![Create a new launch.json for the run configurations](https://github.com/GAIL-4-BARK/bark-ml/blob/gail-4-bark/wiki/docs/create_launch_json.gif)
 
+***
+
+# In depth explanation
+
+# Generate launch configuration script usage
+
+**For in depth information see below.**
+
+I made a script to generate launch configurations. The script generates a finished config for the python file you specify, so you don't have to care anymore.
+
+```
+# Generic version with placeholder tags
+bazel run //utils/python:generate_launch_configuration
+
+# E.g. for the file 'examples/tfa.py'
+# Watch out for the double -- -- in the middle
+bazel run //utils/python:generate_launch_configuration -- --script_path="examples/tfa.py"
+```
+***
+***
 ***
 
 ## Add a run configuration for a python file
@@ -95,20 +111,4 @@ The finished **.vscode/launch.json** should then look like this:
         }
     ]
 }
-```
-
-***
-
-# Easier Usage
-
-I made a script to generate launch configurations. The script generates a finished config for the python file you specify, so you don't have to care anymore.
-
-I currently await review to then merge it to master. In the meantime you can checkout the branch `marcel_bruckner/bazel_research` and run 
-```
-# Generic version with placeholder tags
-bazel run //utils/python:generate_launch_configuration
-
-# E.g. for the file 'examples/tfa.py'
-# Watch out for the double -- -- in the middle
-bazel run //utils/python:generate_launch_configuration -- --script_path="examples/tfa.py"
 ```

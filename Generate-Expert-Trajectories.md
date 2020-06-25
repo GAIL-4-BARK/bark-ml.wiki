@@ -62,3 +62,17 @@ bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- -
 # DR_CHN_Merging_ZS_partial_v02.xodr
 bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_CHN_Merging_ZS/map/DR_CHN_Merging_ZS_partial_v02.xodr --tracks_folder=$INTERACTION_DATASET/DR_CHN_Merging_ZS/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
 ```  
+
+***
+
+# VS Code
+
+I created launch configs for all three map and tracks combinations.  
+You DO NOT have to set the environment variables when debugging with VS Code, but you might have to adjust the paths in launch.json for the `--map_file` and `--tracks_folder`.
+
+Just run one of the following launch.json configs:
+```
+Python: bark_ml/library_wrappers/lib_tf2rl/generate_expert_trajectories (DR_DEU_Merging_MT_v01_shifted)
+Python: bark_ml/library_wrappers/lib_tf2rl/generate_expert_trajectories (DR_DEU_Merging_MT_v01_shifted_extended)
+Python: bark_ml/library_wrappers/lib_tf2rl/generate_expert_trajectories (DR_CHN_Merging_ZS_partial_v02)
+```

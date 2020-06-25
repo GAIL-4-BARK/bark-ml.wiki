@@ -37,6 +37,8 @@ bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- -
 ***
 
 ## Generate Expert Trajectories with rendering
+If one of the renderers is not working for you, please chose the other one or completely omit the `--renderer=...` flag. 
+
 You can watch the simulation by either using the Matplotlib Viewer or the PyGame Viewer.  
 PyGame is much faster, Matplotlib more detailed.
 
@@ -62,8 +64,6 @@ bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- -
 # DR_CHN_Merging_ZS_partial_v02.xodr
 bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_CHN_Merging_ZS/map/DR_CHN_Merging_ZS_partial_v02.xodr --tracks_folder=$INTERACTION_DATASET/DR_CHN_Merging_ZS/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
 ```  
-
-If one of the renderers is not working for you, please chose the other one or completely omit the `--renderer=...` flag. 
 
 ***
 

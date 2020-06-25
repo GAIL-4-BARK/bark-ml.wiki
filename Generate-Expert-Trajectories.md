@@ -1,6 +1,6 @@
 To generate expert trajectories select a map file (.xodr) and a corresponding tracks folder containing the tracks (.csv).
 
-`<PATH-TO-INTERACTION-DATASET>` is the root folder of your interaction dataset clone.
+`<PATH-TO-INTERACTION-DATASET>` is the root folder of your interaction dataset clone.  
 `<EXPERT-TRAJECTORIES-PATH>` is the folder where you want to output the expert trajectories.
  
 ```

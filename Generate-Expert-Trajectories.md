@@ -39,6 +39,7 @@ bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- -
 ## Generate Expert Trajectories with rendering
 You can watch the simulation by either using the Matplotlib Viewer or the PyGame Viewer.  
 PyGame is much faster, Matplotlib more detailed.
+If one of the renderers is not working for you, please chose the other one or completely omit the `--renderer=...` flag. 
 
 Therefore just add the renderer flag:
 ```

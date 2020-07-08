@@ -100,7 +100,24 @@ Key: "done" yields Type <class 'numpy.ndarray'> of Shape (1000, 1)
          .
          .
 ```
+## Hyperparameters
+Generator:
+```
+params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateActor"] = 
+params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateCritic"] = 
+params["ML"]["BehaviorGAILAgent"]["Generator"]["ActorFcLayerParams"] = 
+params["ML"]["BehaviorGAILAgent"]["Generator"]["CriticJointFcLayerParams"] =
+params["ML"]["BehaviorGAILAgent"]["Generator"]["Sigma"] =
+params["ML"]["BehaviorGAILAgent"]["Generator"]["Tau"] =
+params["ML"]["BehaviorGAILAgent"]["WarmUp"] =
+params["ML"]["BehaviorGAILAgent"]["Generator"]["BatchSize"] =
+```
 
-
+Discriminator:
+```
+params["ML"]["BehaviorGAILAgent"]["Discriminator"]["FcLayerParams"] =
+params["ML"]["BehaviorGAILAgent"]["Discriminator"]["LearningRate"] =
+params["ML"]["BehaviorGAILAgent"]["Discriminator"]["BatchSize"] =
+```
 
 

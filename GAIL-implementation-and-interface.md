@@ -107,7 +107,13 @@ params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateActor"] = 0.0001
 params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateCritic"] = 0.0004
 params["ML"]["BehaviorGAILAgent"]["Generator"]["ActorFcLayerParams"] = [400, 300]
 params["ML"]["BehaviorGAILAgent"]["Generator"]["CriticJointFcLayerParams"] = [400, 300]
+# standard deviation for noise being added to the actor's action given state
 params["ML"]["BehaviorGAILAgent"]["Generator"]["Sigma"] = 0.1
+# tau: parameter used for updating the weights of actor and critic
+# new_weight = (1 - tau) * new_weight + tau * old_weight
+# The permitted range is 0 < tau <= 1,
+# with small tau representing an incremental update,
+# and tau == 1 representing a full update (that is, a straight copy)
 params["ML"]["BehaviorGAILAgent"]["Generator"]["Tau"] = 0.005
 params["ML"]["BehaviorGAILAgent"]["Generator"]["BatchSize"] = 100
 ```

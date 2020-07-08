@@ -103,21 +103,20 @@ Key: "done" yields Type <class 'numpy.ndarray'> of Shape (1000, 1)
 ## Hyperparameters
 Generator:
 ```
-params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateActor"] = 
-params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateCritic"] = 
-params["ML"]["BehaviorGAILAgent"]["Generator"]["ActorFcLayerParams"] = 
-params["ML"]["BehaviorGAILAgent"]["Generator"]["CriticJointFcLayerParams"] =
-params["ML"]["BehaviorGAILAgent"]["Generator"]["Sigma"] =
-params["ML"]["BehaviorGAILAgent"]["Generator"]["Tau"] =
-params["ML"]["BehaviorGAILAgent"]["WarmUp"] =
-params["ML"]["BehaviorGAILAgent"]["Generator"]["BatchSize"] =
+params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateActor"] = 0.0001
+params["ML"]["BehaviorGAILAgent"]["Generator"]["LearningRateCritic"] = 0.0004
+params["ML"]["BehaviorGAILAgent"]["Generator"]["ActorFcLayerParams"] = [400, 300]
+params["ML"]["BehaviorGAILAgent"]["Generator"]["CriticJointFcLayerParams"] = [400, 300]
+params["ML"]["BehaviorGAILAgent"]["Generator"]["Sigma"] = 0.1
+params["ML"]["BehaviorGAILAgent"]["Generator"]["Tau"] = 0.005
+params["ML"]["BehaviorGAILAgent"]["Generator"]["BatchSize"] = 100
 ```
 
 Discriminator:
 ```
-params["ML"]["BehaviorGAILAgent"]["Discriminator"]["FcLayerParams"] =
-params["ML"]["BehaviorGAILAgent"]["Discriminator"]["LearningRate"] =
-params["ML"]["BehaviorGAILAgent"]["Discriminator"]["BatchSize"] =
+params["ML"]["BehaviorGAILAgent"]["Discriminator"]["FcLayerParams"] = [400, 300]
+params["ML"]["BehaviorGAILAgent"]["Discriminator"]["LearningRate"] = 0.0004
+params["ML"]["BehaviorGAILAgent"]["Discriminator"]["BatchSize"] = 32
 ```
 
 

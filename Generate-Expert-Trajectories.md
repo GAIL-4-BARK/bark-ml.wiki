@@ -25,13 +25,13 @@ You can run all three, or just one as you like.
 # or replace $INTERACTION_DATASET and $EXPERT_TRAJECTORIES_PATH by hand. (really much NOT suggested!)
 
 # DR_DEU_Merging_MT_v01_shifted.xodr
-bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted.xodr --tracks_folder=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH
+bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted.xodr --tracks_dir=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH
 
 # DR_DEU_Merging_MT_v01_shifted_extended.xodr
-bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted_extended.xodr --tracks_folder=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH
+bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted_extended.xodr --tracks_dir=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH
 
 # DR_CHN_Merging_ZS_partial_v02.xodr
-bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_CHN_Merging_ZS/map/DR_CHN_Merging_ZS_partial_v02.xodr --tracks_folder=$INTERACTION_DATASET/DR_CHN_Merging_ZS/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH
+bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_CHN_Merging_ZS/map/DR_CHN_Merging_ZS_partial_v02.xodr --tracks_dir=$INTERACTION_DATASET/DR_CHN_Merging_ZS/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH
 ```  
 
 ***
@@ -56,13 +56,13 @@ So combined with the generate commands it is:
 # or replace $INTERACTION_DATASET and $EXPERT_TRAJECTORIES_PATH by hand. (really much NOT suggested!)
 
 # DR_DEU_Merging_MT_v01_shifted.xodr
-bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted.xodr --tracks_folder=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
+bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted.xodr --tracks_dir=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
 
 # DR_DEU_Merging_MT_v01_shifted_extended.xodr
-bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted_extended.xodr --tracks_folder=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
+bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_DEU_Merging_MT/map/DR_DEU_Merging_MT_v01_shifted_extended.xodr --tracks_dir=$INTERACTION_DATASET/DR_DEU_Merging_MT/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
 
 # DR_CHN_Merging_ZS_partial_v02.xodr
-bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_CHN_Merging_ZS/map/DR_CHN_Merging_ZS_partial_v02.xodr --tracks_folder=$INTERACTION_DATASET/DR_CHN_Merging_ZS/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
+bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- --map_file=$INTERACTION_DATASET/DR_CHN_Merging_ZS/map/DR_CHN_Merging_ZS_partial_v02.xodr --tracks_dir=$INTERACTION_DATASET/DR_CHN_Merging_ZS/tracks --expert_trajectories_path=$EXPERT_TRAJECTORIES_PATH --renderer=pygame
 ```  
 
 ***
@@ -70,7 +70,7 @@ bazel run //bark_ml/library_wrappers/lib_tf2rl:generate_expert_trajectories -- -
 # VS Code
 
 I created launch configs for all three map and tracks combinations.  
-You DO NOT have to set the environment variables when debugging with VS Code, but you might have to adjust the paths in launch.json for the `--map_file` and `--tracks_folder`.
+You DO NOT have to set the environment variables when debugging with VS Code, but you might have to adjust the paths in launch.json for the `--map_file` and `--tracks_dir`.
 
 Just run one of the following launch.json configs:
 ```
